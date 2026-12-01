@@ -1,0 +1,7 @@
+b8773ca31448e6e389dd23a302164a39cce579b8cb6e293c71ce0ee91d62e269  WujiTerm-0.6.21-macos-universal.dmg
+a8797f1d5472033cfe486ddcda219f77704103678025958fe8698675cd516737  WujiTerm-windows-x86_64.zip
+5f8f3be1ec2ec66b0d83af7939284fd8f3410dad79ca4e231e93ad0c2af4f226  WujiTerm-cli-tools-windows-x86_64.zip
+7031763ad047ddf22f97bca80c3c6ddd238c8f30c987e90068b78c91aa27c12e  WujiTerm-linux-x86_64.tar.gz
+1f10031a13e18d4940773b9d29eac1ada278943150d4089be9a2267626edb4c3  WujiTerm-cli-tools-linux-x86_64.tar.gz
+8a6a9136b638da01cadacf6ac763292b866e8c025690fa1d2cab98af9477665c  WujiTerm-linux-aarch64.tar.gz
+024001852708fe06e08443a3a7f455824f114b1e6b9f0b0ae451257734f80a14  WujiTerm-cli-tools-linux-aarch64.tar.gz

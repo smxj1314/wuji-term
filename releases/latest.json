@@ -1,23 +1,23 @@
 {
-  "version": "0.6.20",
-  "pub_date": "2026-11-30",
-  "notes": "## WujiTerm v0.6.20 正式发布\n\n### 新增与优化\n- **主机标签名称显示模式（TabTitleMode）**：新增「配置名称」与「远端 Shell 动态标题 (OSC)」两种标签名称模式，支持在配置与命令面板中切换，避免远端 Shell OSC 标题覆盖主机配置名称\n- **远程控制弹窗重构与体验优化**：重构 `remote_control_modal` 交互与界面布局，并进一步降低 Clash/Surge 虚拟 TUN 网卡（`198.18.0.0/15`）在局域网 IP 优先级中的权重\n- **文档同步完善**：更新项目 README 说明文档",
+  "version": "0.6.21",
+  "pub_date": "2026-12-01",
+  "notes": "## WujiTerm v0.6.21 正式发布\n\n### 新增功能\n- **内置 AI Token API 网关（AI Gateway Studio）**：新增 `wuji-ai-gateway` 与可视化控制台，支持 OpenAI / Anthropic / Codex Responses API 中继、密钥池调度、配额管理与 Token 成本统计分析\n- **侧边栏服务功能开关（Feature Toggles）**：支持在设置中自由开启或停用左侧「服务分类」下的主机分类与内置功能模块开关，并在命令面板与系统菜单中同步提供快捷入口",
   "platforms": {
     "macos-universal": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.20/WujiTerm-0.6.20-macos-universal.dmg",
-      "sha256": "c2442bc6d13a052fd7821d50a2fa167a35e2ca6e6e772e1ed3a8154eb576e94d"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.21/WujiTerm-0.6.21-macos-universal.dmg",
+      "sha256": "b8773ca31448e6e389dd23a302164a39cce579b8cb6e293c71ce0ee91d62e269"
     },
     "linux-x86_64": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.20/WujiTerm-linux-x86_64.tar.gz",
-      "sha256": "23f74e8db216e3df6d4670bcc33cec0bfc988186288657330f97c003b793e557"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.21/WujiTerm-linux-x86_64.tar.gz",
+      "sha256": "7031763ad047ddf22f97bca80c3c6ddd238c8f30c987e90068b78c91aa27c12e"
     },
     "linux-aarch64": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.20/WujiTerm-linux-aarch64.tar.gz",
-      "sha256": "f5e04f0c75ef10de6b95ef80c9a24b982f03312980d367c72e5fc902af8c3e71"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.21/WujiTerm-linux-aarch64.tar.gz",
+      "sha256": "8a6a9136b638da01cadacf6ac763292b866e8c025690fa1d2cab98af9477665c"
     },
     "windows-x86_64": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.20/WujiTerm-windows-x86_64.zip",
-      "sha256": "126408fb43775317f0a28c62fdca14e805b4cd0e395c27737015d1532c2c5c59"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.21/WujiTerm-windows-x86_64.zip",
+      "sha256": "a8797f1d5472033cfe486ddcda219f77704103678025958fe8698675cd516737"
     }
   }
 }
