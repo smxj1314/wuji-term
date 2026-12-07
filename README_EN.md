@@ -8,7 +8,7 @@
 
 *Unifying Native GPU Terminal, Multi-Hop Bastion & K8S Automation, Keyboard Hint Mode & AI Agent Prompt Queue, IDE Code Jump & Adaptive Batch Paste, Offline Local LLM AI Copilot, Ops Memo Studio, SQL & Redis Data Studio, Native Windows RDP / Cross-Platform VNC / WebRTC Remote Desktop & Mobile QR Control, Zero-Root Userspace VPN, Pure-Native SFTP, and End-to-End Encrypted Cloud Sync*
 
-[![Release](https://img.shields.io/badge/Release-v0.6.25-F59E0B?style=flat-square)](https://github.com/smxj1314/wuji-term/releases/tag/v0.6.25)
+[![Release](https://img.shields.io/badge/Release-v0.6.26-F59E0B?style=flat-square)](https://github.com/smxj1314/wuji-term/releases/tag/v0.6.26)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20Universal%20%7C%20Linux%20x86__64%2FARM64%20%7C%20Windows%20x86__64-0EA5E9?style=flat-square)](https://github.com/smxj1314/wuji-term/releases/latest)
 [![Experience](https://img.shields.io/badge/Experience-Native%20Speed%20%7C%20Fluid%20Rendering-10B981?style=flat-square)](#why-wujiterm)
 [![Security](https://img.shields.io/badge/Security-Touch%20ID%20Vault%20Lock%20%7C%20Offline%20Local%20AI%20%7C%20E2EE%20Sync-6366F1?style=flat-square)](#11-visual-personalization-vault-lock-auto-update--encrypted-sync)
@@ -312,29 +312,29 @@ Alongside the desktop app, WujiTerm includes an AI-friendly declarative CLI (cha
 
 ## Download & Installation
 
-Latest Release: **`v0.6.25`** — download installers from [GitHub Releases (`v0.6.25`)](https://github.com/smxj1314/wuji-term/releases/tag/v0.6.25) or directly from the repository folder [releases/v0.6.25](releases/v0.6.25):
+Latest Release: **`v0.6.26`** — download installers from [GitHub Releases (`v0.6.26`)](https://github.com/smxj1314/wuji-term/releases/tag/v0.6.26) or directly from the repository folder [releases/v0.6.26](releases/v0.6.26):
 
 | Platform & Architecture | Package | Size | GitHub Release | Repo Direct |
 | :--- | :--- | :--- | :--- | :--- |
-| **macOS Universal** (Apple Silicon M1/M2/M3/M4 & Intel, macOS 13.0+) | `WujiTerm-0.6.25-macos-universal.dmg` | 45 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-0.6.25-macos-universal.dmg) | [Direct](releases/v0.6.25/WujiTerm-0.6.25-macos-universal.dmg) |
-| **Linux (`x86_64`)** Desktop + CLI + Sync Server | `WujiTerm-linux-x86_64.tar.gz` | 30 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-linux-x86_64.tar.gz) | [Direct](releases/v0.6.25/WujiTerm-linux-x86_64.tar.gz) |
-| **Linux (`x86_64`)** CLI & Private Sync Server (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-linux-x86_64.tar.gz` | 7.8 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-cli-tools-linux-x86_64.tar.gz) | [Direct](releases/v0.6.25/WujiTerm-cli-tools-linux-x86_64.tar.gz) |
-| **Linux (`aarch64` / ARM64)** Desktop + CLI + Sync Server | `WujiTerm-linux-aarch64.tar.gz` | 28 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-linux-aarch64.tar.gz) | [Direct](releases/v0.6.25/WujiTerm-linux-aarch64.tar.gz) |
-| **Linux (`aarch64` / ARM64)** CLI & Private Sync Server (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-linux-aarch64.tar.gz` | 7.3 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-cli-tools-linux-aarch64.tar.gz) | [Direct](releases/v0.6.25/WujiTerm-cli-tools-linux-aarch64.tar.gz) |
-| **Windows 10 / 11 (`x86_64`)** Portable Desktop App | `WujiTerm-windows-x86_64.zip` | 17 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-windows-x86_64.zip) | [Direct](releases/v0.6.25/WujiTerm-windows-x86_64.zip) |
-| **Windows 10 / 11 (`x86_64`)** CLI & Private Sync Server (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-windows-x86_64.zip` | 6.6 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-cli-tools-windows-x86_64.zip) | [Direct](releases/v0.6.25/WujiTerm-cli-tools-windows-x86_64.zip) |
+| **macOS Universal** (Apple Silicon M1/M2/M3/M4 & Intel, macOS 13.0+) | `WujiTerm-0.6.26-macos-universal.dmg` | 46 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-0.6.26-macos-universal.dmg) | [Direct](releases/v0.6.26/WujiTerm-0.6.26-macos-universal.dmg) |
+| **Linux (`x86_64`)** Desktop + CLI + Sync Server | `WujiTerm-linux-x86_64.tar.gz` | 30 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-linux-x86_64.tar.gz) | [Direct](releases/v0.6.26/WujiTerm-linux-x86_64.tar.gz) |
+| **Linux (`x86_64`)** CLI & Private Sync Server (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-linux-x86_64.tar.gz` | 7.9 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-cli-tools-linux-x86_64.tar.gz) | [Direct](releases/v0.6.26/WujiTerm-cli-tools-linux-x86_64.tar.gz) |
+| **Linux (`aarch64` / ARM64)** Desktop + CLI + Sync Server | `WujiTerm-linux-aarch64.tar.gz` | 28 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-linux-aarch64.tar.gz) | [Direct](releases/v0.6.26/WujiTerm-linux-aarch64.tar.gz) |
+| **Linux (`aarch64` / ARM64)** CLI & Private Sync Server (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-linux-aarch64.tar.gz` | 7.4 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-cli-tools-linux-aarch64.tar.gz) | [Direct](releases/v0.6.26/WujiTerm-cli-tools-linux-aarch64.tar.gz) |
+| **Windows 10 / 11 (`x86_64`)** Portable Desktop App | `WujiTerm-windows-x86_64.zip` | 18 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-windows-x86_64.zip) | [Direct](releases/v0.6.26/WujiTerm-windows-x86_64.zip) |
+| **Windows 10 / 11 (`x86_64`)** CLI & Private Sync Server (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-windows-x86_64.zip` | 6.6 MB | [Download](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-cli-tools-windows-x86_64.zip) | [Direct](releases/v0.6.26/WujiTerm-cli-tools-windows-x86_64.zip) |
 
 ### Installation Notes
 - **macOS (Universal — Apple Silicon M1/M2/M3/M4 & Intel)**:
   - **Option 1: Download via `curl` (Recommended — avoids browser quarantine blocking)**:
     ```bash
-    curl -fL -o ~/Downloads/WujiTerm-0.6.25-macos-universal.dmg \
-      https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-0.6.25-macos-universal.dmg && \
-      open ~/Downloads/WujiTerm-0.6.25-macos-universal.dmg
+    curl -fL -o ~/Downloads/WujiTerm-0.6.26-macos-universal.dmg \
+      https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-0.6.26-macos-universal.dmg && \
+      open ~/Downloads/WujiTerm-0.6.26-macos-universal.dmg
     ```
     Once the disk image opens, drag `WujiTerm.app` into `Applications` (bundles `wuji` CLI and `wuji-sync-server` inside the app).
   - **Option 2: Browser Download**:
-    - Download `WujiTerm-0.6.25-macos-universal.dmg`, open it, and drag `WujiTerm.app` into `Applications`.
+    - Download `WujiTerm-0.6.26-macos-universal.dmg`, open it, and drag `WujiTerm.app` into `Applications`.
   - **Fixing macOS Gatekeeper Warnings ("Damaged" / "Unidentified Developer")**:
     - Because the macOS build is currently ad-hoc signed without Apple Developer ID notarization, downloads via web browsers automatically receive the `com.apple.quarantine` attribute. On first launch, macOS Gatekeeper may block the app with **"WujiTerm is damaged and can't be opened. You should move it to the Trash."** or **"Apple could not verify WujiTerm is free of malware / cannot be opened because the developer cannot be verified"** (the package is not actually corrupted).
     - After dragging `WujiTerm.app` into `Applications`, remove the quarantine attribute in Terminal and launch again:
@@ -348,14 +348,14 @@ Latest Release: **`v0.6.25`** — download installers from [GitHub Releases (`v0
 - **Windows 10 / 11 (`x86_64` Portable)**:
   - Desktop App: Download `WujiTerm-windows-x86_64.zip`, extract to any folder (e.g. `D:\Apps\WujiTerm`), and launch `wujiterm.exe` (no installation or admin privileges required; if SmartScreen appears on first launch, click **More info → Run anyway**).
   - CLI & Private Sync Tools: Download `WujiTerm-cli-tools-windows-x86_64.zip` (`wuji.exe` + `wuji-sync-server.exe`).
-- **SHA-256 Checksums** ([SHA256SUMS.txt](releases/v0.6.25/SHA256SUMS.txt)):
-  - `WujiTerm-0.6.25-macos-universal.dmg`: `9aa0e4b33b7a7321f21923f542616dbde42dc0660b3f0d5f66f65adacff203ae`
-  - `WujiTerm-linux-x86_64.tar.gz`: `997bd465bd3cf58532b7981454e3cefdd2bcd808c30345caa610c3a4bea8efab`
-  - `WujiTerm-cli-tools-linux-x86_64.tar.gz`: `b9a232c2a29649a8f31a493e5faa2a6b0a86af8081f1ffb47b241e1e77d02743`
-  - `WujiTerm-linux-aarch64.tar.gz`: `4d3b60b0044fc7f31126e7c8a28c9ff020f300cbaf55420c7aa81a8fc14bae5d`
-  - `WujiTerm-cli-tools-linux-aarch64.tar.gz`: `3d7df5bfad494b5aae567022d41b8397d27bf23da776a5b6632668c032bb85c2`
-  - `WujiTerm-windows-x86_64.zip`: `92018f0fecb515bcef17a853e8359e0d2dc4ca30c88e6e035b65f88b388f1a7d`
-  - `WujiTerm-cli-tools-windows-x86_64.zip`: `3e29fefd12d0f0e8584aad0100e43e89d8aa87bc691e2c4c49ac24e5baa9ce41`
+- **SHA-256 Checksums** ([SHA256SUMS.txt](releases/v0.6.26/SHA256SUMS.txt)):
+  - `WujiTerm-0.6.26-macos-universal.dmg`: `259349cc52946027b936a10cbd82897bdf11b88ea9a72233aea13b4520201e2d`
+  - `WujiTerm-linux-x86_64.tar.gz`: `d3e7a18eff40961f06bda994a5f5c953b146910cf5b6b8f187d31cb043356544`
+  - `WujiTerm-cli-tools-linux-x86_64.tar.gz`: `3d4968d1b5229ffeda5091a06d9aea6a7a5b38b0f9df4555b05a09d39f213c87`
+  - `WujiTerm-linux-aarch64.tar.gz`: `ee96f24c242673ae953316e08bfe2832b5568bfc9e55ba59bd22be23edfee43b`
+  - `WujiTerm-cli-tools-linux-aarch64.tar.gz`: `e1fa6bb1cee1bb37d2d6cfb088d9aede3b54f610bd29915285b1d226237d7511`
+  - `WujiTerm-windows-x86_64.zip`: `5864cd39b352b49cc521adb6c29d17475f5ee51c617d4025f715dfbabd8534d7`
+  - `WujiTerm-cli-tools-windows-x86_64.zip`: `d04ee1710403f01ef7365b928124ebb9d2d9241b4df0d2081d36b726e9786d80`
 
 ---
 

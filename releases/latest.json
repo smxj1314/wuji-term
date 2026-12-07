@@ -1,23 +1,23 @@
 {
-  "version": "0.6.25",
-  "pub_date": "2026-12-05",
-  "notes": "## WujiTerm v0.6.25 正式发布\n\n### 新增与优化\n- **容器 / Pod 实时终端文件浏览器与传输**：支持直接通过实时终端会话操作 Docker 容器与 Kubernetes Pod 文件浏览器及文件传输（`file_explorer` / `pty_transfer`）\n- **批量粘贴与系统菜单增强**：大幅优化批量粘贴弹窗（`batch_paste`）交互体验，完善系统菜单栏与退出确认流程（`system_menu`）\n- **移动端图标与工程完善**：更新 Android / iOS 应用图标资源与 iOS `project.yml` 构建配置",
+  "version": "0.6.26",
+  "pub_date": "2026-12-07",
+  "notes": "## WujiTerm v0.6.26 正式发布\n\n### 新增与优化\n- **自动化护栏与快捷指令增强（Guardrail & Snippets）**：大幅强化 `wuji-automation::guardrail` 安全护栏规则与拦截能力，新增 `snippet_script_tests` 与批量粘贴（`batch_paste`）、实时过滤（`live_filter`）优化\n- **容器 / K8s 与终端文件传输升级**：增强 `wuji-containers` Docker/K8s 管理能力，优化文件浏览器（`file_explorer`）与 PTY 传输（`pty_transfer`）稳定性\n- **远程桌面、远控与移动端完善**：优化 `wuji-remote-desktop`（macOS ScreenCaptureKit 采集与 WebRTC 主/客户端传输）、`remote_control_modal`、Cloudflare 信令（`deploy/cloudflare-signal`）及 Android / iOS 客户端交互体验\n- **配置与基础能力提升**：完善 `wuji-config`、`wuji-data` SQLite、`wuji-mcp` 工具调用及系统菜单与桌面通知体验",
   "platforms": {
     "macos-universal": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-0.6.25-macos-universal.dmg",
-      "sha256": "9aa0e4b33b7a7321f21923f542616dbde42dc0660b3f0d5f66f65adacff203ae"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-0.6.26-macos-universal.dmg",
+      "sha256": "259349cc52946027b936a10cbd82897bdf11b88ea9a72233aea13b4520201e2d"
     },
     "linux-x86_64": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-linux-x86_64.tar.gz",
-      "sha256": "997bd465bd3cf58532b7981454e3cefdd2bcd808c30345caa610c3a4bea8efab"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-linux-x86_64.tar.gz",
+      "sha256": "d3e7a18eff40961f06bda994a5f5c953b146910cf5b6b8f187d31cb043356544"
     },
     "linux-aarch64": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-linux-aarch64.tar.gz",
-      "sha256": "4d3b60b0044fc7f31126e7c8a28c9ff020f300cbaf55420c7aa81a8fc14bae5d"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-linux-aarch64.tar.gz",
+      "sha256": "ee96f24c242673ae953316e08bfe2832b5568bfc9e55ba59bd22be23edfee43b"
     },
     "windows-x86_64": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.25/WujiTerm-windows-x86_64.zip",
-      "sha256": "92018f0fecb515bcef17a853e8359e0d2dc4ca30c88e6e035b65f88b388f1a7d"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-windows-x86_64.zip",
+      "sha256": "5864cd39b352b49cc521adb6c29d17475f5ee51c617d4025f715dfbabd8534d7"
     }
   }
 }
