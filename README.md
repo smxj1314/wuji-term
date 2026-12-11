@@ -9,7 +9,7 @@
 *告别多工具反复切换与 Electron 内存臃肿，基于 Rust + `libghostty-vt` + `wgpu` 原生构建：一站式整合高速终端、多层堡垒机与 K8S 自动化、Kubernetes & Docker 容器工作台、内置 AI Token API 网关、内置 MCP Server、离线本地大模型 AI 副驾驶、Hint 键盘直达与 Agent 提示词队列、备忘录工作台、6 引擎 SQL/SQLite/Redis 数据工作台、Windows RDP / 跨平台 VNC / WebRTC 远程桌面、原生 iOS/Android 移动客户端、纯原生 SFTP 与端到端加密多端同步*
 
 [![Website](https://img.shields.io/badge/Website-产品宣传页-0EA5E9?style=flat-square)](https://smxj1314.github.io/wuji-term/)
-[![Release](https://img.shields.io/badge/Release-v0.6.26-F59E0B?style=flat-square)](https://github.com/smxj1314/wuji-term/releases/tag/v0.6.26)
+[![Release](https://img.shields.io/badge/Release-v0.6.27-F59E0B?style=flat-square)](https://github.com/smxj1314/wuji-term/releases/tag/v0.6.27)
 [![Platform](https://img.shields.io/badge/Platform-macOS%20Universal%20%7C%20Linux%20x86__64%2FARM64%20%7C%20Windows%20x86__64%20%7C%20iOS%20%26%20Android-14B8A6?style=flat-square)](https://github.com/smxj1314/wuji-term/releases/latest)
 [![Experience](https://img.shields.io/badge/Experience-Rust%20原生%20GPU%20%7C%20零%20WebView-10B981?style=flat-square)](#为什么选择-wujiterm)
 [![License](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)](#开源协议)
@@ -302,29 +302,29 @@
 
 ## 下载与安装
 
-当前最新版本：**`v0.6.26`** —— 可直接从 [GitHub Releases (`v0.6.26`)](https://github.com/smxj1314/wuji-term/releases/tag/v0.6.26)、[产品宣传网页](https://smxj1314.github.io/wuji-term/) 或本仓库 [releases/v0.6.26](releases/v0.6.26) 目录下载对应平台的安装包：
+当前最新版本：**`v0.6.27`** —— 可直接从 [GitHub Releases (`v0.6.27`)](https://github.com/smxj1314/wuji-term/releases/tag/v0.6.27)、[产品宣传网页](https://smxj1314.github.io/wuji-term/) 或本仓库 [releases/v0.6.27](releases/v0.6.27) 目录下载对应平台的安装包：
 
 | 平台与架构 | 安装包 | 大小 | Release 直链下载 | 仓库直链下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **macOS Universal**（Apple Silicon M1/M2/M3/M4 & Intel，macOS 13.0+） | `WujiTerm-0.6.26-macos-universal.dmg` | 46 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-0.6.26-macos-universal.dmg) | [仓库下载](releases/v0.6.26/WujiTerm-0.6.26-macos-universal.dmg) |
-| **Linux (`x86_64`)** 桌面版 + CLI + 同步服务端 | `WujiTerm-linux-x86_64.tar.gz` | 30 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-linux-x86_64.tar.gz) | [仓库下载](releases/v0.6.26/WujiTerm-linux-x86_64.tar.gz) |
-| **Linux (`x86_64`)** 命令行与私有同步工具 (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-linux-x86_64.tar.gz` | 7.9 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-cli-tools-linux-x86_64.tar.gz) | [仓库下载](releases/v0.6.26/WujiTerm-cli-tools-linux-x86_64.tar.gz) |
-| **Linux (`aarch64` / ARM64)** 桌面版 + CLI + 同步服务端 | `WujiTerm-linux-aarch64.tar.gz` | 28 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-linux-aarch64.tar.gz) | [仓库下载](releases/v0.6.26/WujiTerm-linux-aarch64.tar.gz) |
-| **Linux (`aarch64` / ARM64)** 命令行与私有同步工具 (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-linux-aarch64.tar.gz` | 7.4 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-cli-tools-linux-aarch64.tar.gz) | [仓库下载](releases/v0.6.26/WujiTerm-cli-tools-linux-aarch64.tar.gz) |
-| **Windows 10 / 11 (`x86_64`)** 桌面绿色免安装版 | `WujiTerm-windows-x86_64.zip` | 18 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-windows-x86_64.zip) | [仓库下载](releases/v0.6.26/WujiTerm-windows-x86_64.zip) |
-| **Windows 10 / 11 (`x86_64`)** 命令行与私有同步工具 (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-windows-x86_64.zip` | 6.6 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-cli-tools-windows-x86_64.zip) | [仓库下载](releases/v0.6.26/WujiTerm-cli-tools-windows-x86_64.zip) |
+| **macOS Universal**（Apple Silicon M1/M2/M3/M4 & Intel，macOS 13.0+） | `WujiTerm-0.6.27-macos-universal.dmg` | 46 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.27/WujiTerm-0.6.27-macos-universal.dmg) | [仓库下载](releases/v0.6.27/WujiTerm-0.6.27-macos-universal.dmg) |
+| **Linux (`x86_64`)** 桌面版 + CLI + 同步服务端 | `WujiTerm-linux-x86_64.tar.gz` | 30 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.27/WujiTerm-linux-x86_64.tar.gz) | [仓库下载](releases/v0.6.27/WujiTerm-linux-x86_64.tar.gz) |
+| **Linux (`x86_64`)** 命令行与私有同步工具 (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-linux-x86_64.tar.gz` | 8.2 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.27/WujiTerm-cli-tools-linux-x86_64.tar.gz) | [仓库下载](releases/v0.6.27/WujiTerm-cli-tools-linux-x86_64.tar.gz) |
+| **Linux (`aarch64` / ARM64)** 桌面版 + CLI + 同步服务端 | `WujiTerm-linux-aarch64.tar.gz` | 29 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.27/WujiTerm-linux-aarch64.tar.gz) | [仓库下载](releases/v0.6.27/WujiTerm-linux-aarch64.tar.gz) |
+| **Linux (`aarch64` / ARM64)** 命令行与私有同步工具 (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-linux-aarch64.tar.gz` | 7.7 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.27/WujiTerm-cli-tools-linux-aarch64.tar.gz) | [仓库下载](releases/v0.6.27/WujiTerm-cli-tools-linux-aarch64.tar.gz) |
+| **Windows 10 / 11 (`x86_64`)** 桌面绿色免安装版 | `WujiTerm-windows-x86_64.zip` | 18 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.27/WujiTerm-windows-x86_64.zip) | [仓库下载](releases/v0.6.27/WujiTerm-windows-x86_64.zip) |
+| **Windows 10 / 11 (`x86_64`)** 命令行与私有同步工具 (`wuji` + `wuji-sync-server`) | `WujiTerm-cli-tools-windows-x86_64.zip` | 6.8 MB | [Release 下载](https://github.com/smxj1314/wuji-term/releases/download/v0.6.27/WujiTerm-cli-tools-windows-x86_64.zip) | [仓库下载](releases/v0.6.27/WujiTerm-cli-tools-windows-x86_64.zip) |
 
 ### 安装指引
 - **macOS（Apple Silicon M1/M2/M3/M4 & Intel 通用包）**：
   - **方式一：使用 `curl` 命令行下载（推荐，可避免浏览器隔离标记导致的拦截）**：
     ```bash
-    curl -fL -o ~/Downloads/WujiTerm-0.6.26-macos-universal.dmg \
-      https://github.com/smxj1314/wuji-term/releases/download/v0.6.26/WujiTerm-0.6.26-macos-universal.dmg && \
-      open ~/Downloads/WujiTerm-0.6.26-macos-universal.dmg
+    curl -fL -o ~/Downloads/WujiTerm-0.6.27-macos-universal.dmg \
+      https://github.com/smxj1314/wuji-term/releases/download/v0.6.27/WujiTerm-0.6.27-macos-universal.dmg && \
+      open ~/Downloads/WujiTerm-0.6.27-macos-universal.dmg
     ```
     执行后会自动下载并打开安装包，将 `WujiTerm.app` 拖入 `Applications` 文件夹即可正常启动（应用包内已包含 `wuji` CLI 与 `wuji-sync-server`）。
   - **方式二：浏览器下载安装包**：
-    - 下载 `WujiTerm-0.6.26-macos-universal.dmg`，双击打开并将 `WujiTerm.app` 拖入 `Applications` 文件夹。
+    - 下载 `WujiTerm-0.6.27-macos-universal.dmg`，双击打开并将 `WujiTerm.app` 拖入 `Applications` 文件夹。
   - **macOS 首次打开提示「已损坏」或「无法验证开发者」的解决方法**：
     - 将 `WujiTerm.app` 拖入 `Applications` 文件夹后，在终端执行以下命令清除浏览器隔离属性即可正常打开：
       ```bash
@@ -338,14 +338,14 @@
   - 桌面端：下载 `WujiTerm-windows-x86_64.zip`，解压至任意固定目录（如 `D:\Apps\WujiTerm`），双击运行 `wujiterm.exe` 即可使用，无需管理员权限；首次运行如遇 Windows SmartScreen 提示，点击「更多信息」→「仍要运行」即可。
   - 命令行与私有同步工具：下载 `WujiTerm-cli-tools-windows-x86_64.zip`（包含 `wuji.exe` 与 `wuji-sync-server.exe`）。
 - **完整性校验（SHA-256）**：
-  - 完整校验文件见 [SHA256SUMS.txt](releases/v0.6.26/SHA256SUMS.txt)：
-    - `WujiTerm-0.6.26-macos-universal.dmg`：`259349cc52946027b936a10cbd82897bdf11b88ea9a72233aea13b4520201e2d`
-    - `WujiTerm-linux-x86_64.tar.gz`：`d3e7a18eff40961f06bda994a5f5c953b146910cf5b6b8f187d31cb043356544`
-    - `WujiTerm-cli-tools-linux-x86_64.tar.gz`：`3d4968d1b5229ffeda5091a06d9aea6a7a5b38b0f9df4555b05a09d39f213c87`
-    - `WujiTerm-linux-aarch64.tar.gz`：`ee96f24c242673ae953316e08bfe2832b5568bfc9e55ba59bd22be23edfee43b`
-    - `WujiTerm-cli-tools-linux-aarch64.tar.gz`：`e1fa6bb1cee1bb37d2d6cfb088d9aede3b54f610bd29915285b1d226237d7511`
-    - `WujiTerm-windows-x86_64.zip`：`5864cd39b352b49cc521adb6c29d17475f5ee51c617d4025f715dfbabd8534d7`
-    - `WujiTerm-cli-tools-windows-x86_64.zip`：`d04ee1710403f01ef7365b928124ebb9d2d9241b4df0d2081d36b726e9786d80`
+  - 完整校验文件见 [SHA256SUMS.txt](releases/v0.6.27/SHA256SUMS.txt)：
+    - `WujiTerm-0.6.27-macos-universal.dmg`：`cd206e1c89abb735a0065c0ecd536acb40cdda43ffa153b9130483a3e5e5182c`
+    - `WujiTerm-linux-x86_64.tar.gz`：`ea5b20d2be5c9e926d2a2660af82cb19ccfefa1046127b1f1a144265bd836f9f`
+    - `WujiTerm-cli-tools-linux-x86_64.tar.gz`：`aa393adbd941e3226d9cee12c32a96b4b8981b320a85dd16c2a777e4c9c4ec8b`
+    - `WujiTerm-linux-aarch64.tar.gz`：`14861721c3f6571c6ac8ce4cd87442bb2b7f5b9d24dbd7da2eab77e59f353b02`
+    - `WujiTerm-cli-tools-linux-aarch64.tar.gz`：`94fbb72f9369184779a415682e4ef5bf670bb38cb31fba8cc8574afed712d64f`
+    - `WujiTerm-windows-x86_64.zip`：`a19cb3a86ab615aed65d46fdca3715a14af63214759d515b7a0ce38a91f47a26`
+    - `WujiTerm-cli-tools-windows-x86_64.zip`：`8f3b83a22c121fa6243677faee7a3bde6beafe21d8f8ab737d37a2bc177dbfbe`
 
 ---
 
