@@ -1,23 +1,23 @@
 {
-  "version": "0.6.28",
-  "pub_date": "2026-12-15",
-  "notes": "## WujiTerm v0.6.28 正式发布\n\n### 问题修复与体验优化\n- **修复 macOS `.app` 启动本地裸命令报错（`failed to spawn shell command`）**：当 WujiTerm 通过 Finder / Dock / Spotlight（LaunchServices）启动时，进程仅继承精简系统 `PATH`（`/usr/bin:/bin:/usr/sbin:/sbin`），导致位于 `/usr/local/bin`、`/opt/homebrew/bin`、`~/.local/bin` 或自定义用户路径中的本地命令配置无法直接启动。现在 Unix PTY 启动阶段会自动补全常用路径与 `/etc/paths*`、展开 `~` 并按补全后的 `PATH` 解析可执行文件（支持软链接），若仍未命中则兜底探测并缓存用户登录 Shell 的 `PATH`，同时完整尊重 `profile.env` 中显式配置的 `PATH`。\n- **错误提示信息增强**：终端连接启动失败与分屏启动失败的状态栏提示展示完整错误链（含底层 OS 错误原因），便于快速定位问题。",
+  "version": "0.6.29",
+  "pub_date": "2026-12-29",
+  "notes": "## WujiTerm v0.6.29 正式发布\n\n### 新增功能与体验优化\n- **支持自定义终端与日志输出缓存区（回滚行数）**：在「界面配置 → 日志与终端行为」中新增回滚行数设置，提供 `10,000 / 50,000 / 100,000 / 500,000 行` 与 `无限制` 快捷档位，并支持自定义输入（`500`–`1,000,000` 行或 `0` 表示无限制）。\n- **实时动态生效与智能内存配额**：调整缓存区后立即对所有已打开和新打开的终端会话生效，动态更新 Ghostty VT 回滚行数与字节上限并联动调整实时日志过滤缓冲容量，同时持久化至 `config.toml` 与云同步配置。",
   "platforms": {
     "macos-universal": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.28/WujiTerm-0.6.28-macos-universal.dmg",
-      "sha256": "b057ec4c6b86757ada70dd78192ce3e00fbc38ad74feb3d141879bbb77fe860a"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.29/WujiTerm-0.6.29-macos-universal.dmg",
+      "sha256": "9f5ededa5c578806bd4308f31071ceecdf70a3e5226b07ffb3f6f0544861f6b8"
     },
     "linux-x86_64": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.28/WujiTerm-linux-x86_64.tar.gz",
-      "sha256": "92270085d5825dd7bf2753bb0e33a3e744b93d77fa805494ac0e929234c1a828"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.29/WujiTerm-linux-x86_64.tar.gz",
+      "sha256": "d70f2d10f0d0b61f5c0659e842f3f66c1e38f186e0d60f6acd75e03e34f760ae"
     },
     "linux-aarch64": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.28/WujiTerm-linux-aarch64.tar.gz",
-      "sha256": "1f7fd77119ed78d34f9534ec174fd07b8f2996cf2e69927e9184517f093ca79b"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.29/WujiTerm-linux-aarch64.tar.gz",
+      "sha256": "f251bcb1bb486a2cc7d4bce401de27bf811e6c86d077fcbc358e1b0e32d03d23"
     },
     "windows-x86_64": {
-      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.28/WujiTerm-windows-x86_64.zip",
-      "sha256": "a300b88684e98c78284fd919e18f665ec11fb3a14b5a90d04847bbcdee3c065b"
+      "url": "https://github.com/smxj1314/wuji-term/releases/download/v0.6.29/WujiTerm-windows-x86_64.zip",
+      "sha256": "b240d8b311d1f5978040724233caaed2d52ccbf2b6c1af39b22afc73a4f00fbe"
     }
   }
 }
